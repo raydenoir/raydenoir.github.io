@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru" id="top" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Python-разработчик / AI-инженер (LLM, интеграции) · Никита / raydenoir</title>
+  <link rel="alternate" hreflang="en" href="./resume-ai-en.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./routes.js"></script>
+  <link rel="stylesheet" href="./vista.css">
+  <link rel="stylesheet" href="./resume.css">
+  <script defer src="./vista.js"></script>
+  <script defer src="./resume.js"></script>
+</head>
+<body class="cv" data-cv="ai">
+  <svg class="icons" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="i-out"><path d="M5 19 19 5M5 5h14v14"/></g>
+      <g id="i-arrow"><path d="M2 12h20m-8-8 8 8-8 8"/></g>
+      <g id="i-save"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></g>
+      <g id="i-play"><path d="M5 3.5 20 12 5 20.5Z" fill="currentColor" stroke="none"/></g>
+      <g id="i-plane"><path fill="currentColor" stroke="none" d="M21.94 3.47c-.48-.42-1.42-.2-2.37.17L2.41 10.37c-1.35.53-1.6 1.15-.32 1.64l4.67 1.46 10.67-6.64c.66-.4.87-.03.44.36l-8.37 7.59-.33 4.65c.48 0 .72-.22 1.01-.5l2.26-2.19 4.73 3.52c.93.52 1.69.23 1.92-.97l3-14.14c.15-.7.16-1.4-.15-1.68Z"/></g>
+      <g id="i-git"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.4c.57.11.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.27-1.69-1.27-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.77 1.18 1.77 1.18 1.02 1.77 2.7 1.26 3.35.96.1-.74.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.35.78 1.04.78 2.13v3.27c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/></g>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="link home" href="./index.html"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg>Портфолио</a>
+      <nav aria-label="Разделы">
+        <a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#education">Образование</a>
+      </nav>
+      <a class="locale" lang="ru" hreflang="en" aria-label="English" title="English" href="./resume-ai-en.html">EN</a>
+      <a class="download" href="./resume-ai.pdf" download="raydenoir-resume-ai.pdf"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-save"/></svg>Скачать PDF</a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main class="wrap cv-body" id="main" tabindex="-1">
+    <div class="identity">
+      <div class="vista">
+        <img src="./assets/panorama.webp" alt="" width="1408" height="528">
+        <canvas id="vista" width="1408" height="528" aria-hidden="true"></canvas>
+        <div class="local-time" hidden><span class="sr">Системное время</span><time data-time></time></div>
+      </div>
+      <h1 aria-label="Резюме. Никита, raydenoir"><span class="signature">raydeno<span class="dot">i</span>r</span></h1>
+      <p class="role"><strong>Никита</strong><span> / </span>Python-разработчик / AI-инженер (LLM, интеграции)</p>
+      <div class="versions" role="group" aria-label="Версия резюме"><a href="./resume.html">Backend</a><a href="./resume-ai.html" aria-current="page">Прикладной ИИ</a></div>
+      <div class="contacts">
+        <a class="action" href="https://t.me/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plane"/></svg>Telegram<span class="print-handle"> @raydenoir</span></a>
+        <a class="link git" href="https://github.com/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-git"/></svg><span class="web-handle">GitHub</span><span class="print-handle">github.com/raydenoir</span><svg class="i i-out" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="skills">
+        <h2>Технологии</h2>
+        <ul aria-label="Примеры применения технологий"><li><a href="#speech">Python</a></li><li><a href="#speech">FastAPI</a></li><li><a href="#retail">PostgreSQL</a></li><li><a href="#speech">OpenAI API</a></li><li><a href="#retail">OpenCV</a></li><li><a href="#smysl">E5</a></li><li><a href="#about">RAG</a></li></ul>
+      </div>
+    </div>
+    <div class="history">
+      <section id="experience" aria-labelledby="cv-exp"><h2 id="cv-exp">Опыт работы</h2>
+        <article id="speech" class="cv-entry" aria-labelledby="speech-heading">
+              <h3 id="speech-heading">Анализ звонков для компании в сфере недвижимости</h3>
+              <div class="entry-line meta"><span>Python-разработчик</span><span class="when">Февраль 2025 – апрель 2025</span></div>
+              <p>Параллельно с работой в SaleBot разработал и внедрил для отдельного заказчика сервис анализа звонков. Он обрабатывал больше <strong>пяти часов записей</strong> в день. По каждому разговору руководитель отдела продаж получал в CRM краткое содержание и оценку работы менеджера.</p><ul class="accomplishments"><li>Вместе с заказчиком определил критерии оценки разговоров и согласовал формат отчёта.</li><li>Подключил ElevenLabs для распознавания речи и разделения реплик по собеседникам. Через <mark data-skill="OpenAI API">OpenAI API</mark> определял роли участников и анализировал разговор по критериям заказчика.</li><li>Разработал REST API на <mark data-skill="FastAPI">FastAPI</mark> для запуска анализа, отслеживания статуса и получения результатов. Добавил выгрузку отчётов в PDF.</li><li>Распределил обработку записей между воркерами, ограничил число одновременных запросов и настроил повторные попытки с задержкой.</li><li>Сохранял промежуточные результаты. Если запрос к OpenAI завершался ошибкой, сервис продолжал обработку с готовой расшифровки без повторного вызова ElevenLabs.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · asyncio · REST API · Docker · <mark data-skill="OpenAI API">OpenAI API</mark> · ElevenLabs</p><div class="cv-links"><a class="cv-link" href="./index.html#speech">В портфолио<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="retail" class="cv-entry" aria-labelledby="retail-heading">
+              <h3 id="retail-heading">Проектная разработка для розничной сети</h3>
+              <div class="entry-line meta"><span>Python-разработчик</span><span class="when">Май 2026 – декабрь 2026</span></div>
+              <p>Для сети магазинов разработал и внедрил сервис на <mark data-skill="Python">Python</mark> и <mark data-skill="FastAPI">FastAPI</mark> для сбора фотографий товаров. Вместе с сотрудниками и руководством разобрался, как распределяют задания и проверяют снимки. Связал артикулы из Excel с карточками товаров в WooCommerce.</p><ul class="accomplishments"><li>Для той же сети разработал плагин WooCommerce, который сократил время обновления каталога из <strong>8 000+</strong> товаров <strong>с 90 до 5 минут</strong>. Плагин синхронизирует только изменившиеся позиции по SKU и автоматически подбирает размер пакета.</li><li>Спроектировал REST API и схему БД в <mark data-skill="PostgreSQL">PostgreSQL</mark>. Реализовал выдачу заданий по артикулам, загрузку снимков с телефона, проверку и экспорт результатов.</li><li>Разграничил права сотрудников и настроил обработку повторных запросов без дублирования данных при нестабильном соединении.</li><li>Вынес съёмку из Telegram Mini App в веб-приложение, чтобы сотрудники могли пользоваться штатной камерой телефона. Добавил автоматическое сжатие фотографий.</li><li>Написал программу на <mark data-skill="Python">Python</mark> и <mark data-skill="OpenCV">OpenCV</mark> для обработки фотографий товаров. Она выравнивает товар в кадре, приводит снимки к одному масштабу и достраивает фон. В тестовой выгрузке автоматически подготовила <strong>122 из 127</strong> фотографий, остальные пять отправила на проверку.</li><li>Написал тесты на pytest для импорта артикулов, проверки прав и выгрузки снимков. Развернул сервис в Docker и настроил доступ через второй сервер для сотрудников, у которых сервис не открывался по мобильной сети.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · <mark data-skill="PostgreSQL">PostgreSQL</mark> · SQLAlchemy · Docker · pytest · Telegram Mini App · WooCommerce · PHP · JavaScript · MySQL · <mark data-skill="OpenCV">OpenCV</mark></p><div class="cv-links"><a class="cv-link" href="./index.html#retail">Обработка фото<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./index.html#catalog-test">Сравнение импорта<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="salebot" class="cv-entry" aria-labelledby="salebot-heading">
+              <h3 id="salebot-heading">Salebot.pro</h3>
+              <div class="entry-line meta"><span>Fullstack-разработчик</span><span class="when">Ноябрь 2024 – июль 2025</span></div>
+              <p>Работал в продуктовой команде SaleBot над CRM, конструктором воронок продаж и образовательной платформой. Занимался серверной разработкой на <mark data-skill="Python">Python</mark> и Ruby on Rails, писал веб-интерфейсы на JavaScript.</p><ul class="accomplishments"><li>Разрабатывал и поддерживал сервис таблиц на <mark data-skill="FastAPI">FastAPI</mark>. Исправлял ошибки обмена данными между веб-интерфейсом и API.</li><li>Переработал логику конструктора воронок и оптимизировал несколько разделов платформы. В среднем их быстродействие выросло на <strong>30%</strong>.</li><li>Вместе с техподдержкой разбирал обращения клиентов, воспроизводил ошибки и проверял исправления перед релизами. Участвовал в code review.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · <mark data-skill="PostgreSQL">PostgreSQL</mark> · Ruby on Rails · JavaScript · HTML · SCSS</p><div class="cv-links"><a class="cv-link" href="./index.html#salebot">В портфолио<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article>
+      </section>
+      <section id="projects" aria-labelledby="cv-projects"><h2 id="cv-projects">Самостоятельные проекты</h2>
+        <div class="entry-line meta project-meta"><span>Python-разработчик</span><span class="when">Август 2026 – декабрь 2026</span></div><article id="smysl" class="cv-entry"><h3>Смысл · Редактор SVG-иллюстраций</h3>
+                <p>Разработал редактор, который по текстовому описанию подбирает объекты и собирает из них иллюстрацию с редактируемыми слоями. Для семантического поиска использовал <mark data-skill="E5">E5</mark>, для выбора сочетаний объектов обучил модель ранжирования.</p><p>Сравнил семь методов на 300 синтетических запросах. Модель верно подобрала весь набор объектов в 278 случаях (<strong>92,7%</strong>) против 248 (82,7%) у исходной версии на правилах. Автоматизировал проверку качества в CI.</p><div class="cv-links"><a class="cv-link" href="https://github.com/raydenoir/smysl" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Смысл · Редактор SVG-иллюстраций</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="https://github.com/raydenoir/smysl/blob/main/benchmarks/README.md#%D1%87%D1%82%D0%BE-%D0%B4%D0%B0%D1%91%D1%82-%D1%80%D0%B0%D0%BD%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%BE%D0%B2" target="_blank" rel="noopener noreferrer">Результаты теста<span class="sr"> • Смысл · Редактор SVG-иллюстраций</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./index.html#smysl">В портфолио<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="stockroom" class="cv-entry"><h3>Stockroom · Сервис заказов и резервирования товаров</h3>
+                <p>Вместе с AI-агентами писал код и тесты. Сам определил правила резервирования, проверил их при одновременных заказах и сократил число чтений таблиц заказа с четырёх до одного. Провёл 12 парных замеров в k6 со сверкой остатков в <mark data-skill="PostgreSQL">PostgreSQL</mark>.</p><div class="cv-links"><a class="cv-link" href="https://github.com/raydenoir/stockroom" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Stockroom · Сервис заказов и резервирования товаров</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./index.html#stockroom">В портфолио<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article>
+      </section>
+      <section id="education" aria-labelledby="cv-education"><h2 id="cv-education">Образование</h2>
+        <article class="cv-entry">
+          <div class="entry-line">
+            <h3><img src="./assets/innopolis.png" width="32" height="32" alt="">Университет Иннополис</h3>
+            <span class="when">2022–2026</span>
+          </div>
+          <p>Бакалавриат «Информатика и вычислительная техника». <strong>Английский C2.</strong> Все четыре года в Иннополисе учился на английском и на нём же написал диплом.</p>
+          <p><strong>Дипломная работа.</strong> Поведенческий анализ веб-трафика для автоматизированного выявления бот-активности</p>
+        </article>
+        <article class="cv-entry" id="about">
+          <h3>Обо мне</h3><p>Разрабатываю на <mark data-skill="Python">Python</mark> сервисы с языковыми моделями. Внедрил в CRM анализ звонков через ElevenLabs и <mark data-skill="OpenAI API">OpenAI API</mark>. Сервис обрабатывал больше <strong>пяти часов записей</strong> в день и готовил отчёты для руководителя отдела продаж.</p><p>В команде InNoHassle разрабатывал поисковый API на <mark data-skill="FastAPI">FastAPI</mark> для университетской <mark data-skill="RAG">RAG</mark>-системы. Участвовал в подготовке учебных материалов для индексации.</p><p>Ежедневно работаю с ChatGPT и Codex Harness. Под проект настраиваю инструкции, роли и навыки агентов. Ревью поручаю отдельному агенту без истории разработки, прошу воспроизвести найденные ошибки и сам проверяю исправления.</p><div class="cv-links"><a class="cv-link" href="https://capstone.innopolis.university/docs/2024/one-zero-eight/" target="_blank" rel="noopener noreferrer">InNoHassle Search<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="cv-entry" id="skills">
+          <h3>Ключевые навыки</h3>
+          <p><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · LLM · <mark data-skill="OpenAI API">OpenAI API</mark> · REST API · SQL · <mark data-skill="PostgreSQL">PostgreSQL</mark> · Интеграция API · ElevenLabs · Обработка естественного языка · Семантический поиск · Эмбеддинги · <mark data-skill="RAG">RAG</mark> · Автоматизация бизнес-процессов · AI-агенты · Codex · asyncio · <mark data-skill="RabbitMQ">RabbitMQ</mark> · <mark data-skill="Redis">Redis</mark> · Docker · Linux · Git · SQLAlchemy · Pydantic · pytest · CI/CD · JavaScript</p>
+        </article>
+      </section>
+      <div class="cv-foot">
+        <a class="link" href="./index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>Портфолио</a>
+        <a class="link back" href="#top">Наверх<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

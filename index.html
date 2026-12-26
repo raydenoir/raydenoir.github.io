@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru" id="top" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>raydenoir · Никита</title>
+  <link rel="alternate" hreflang="en" href="./en.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" sizes="16x16">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./routes.js"></script>
+  <script defer src="./app.js"></script>
+  <script defer src="./display.js"></script>
+  <script defer src="./assets/ena-light.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="i-out"><path d="M5 19 19 5M5 5h14v14"/></g>
+      <g id="i-arrow"><path d="M2 12h20m-8-8 8 8-8 8"/></g>
+      <g id="i-save"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></g>
+      <g id="i-play"><path d="M5 3.5 20 12 5 20.5Z" fill="currentColor" stroke="none"/></g>
+      <g id="i-plane"><path fill="currentColor" stroke="none" d="M21.94 3.47c-.48-.42-1.42-.2-2.37.17L2.41 10.37c-1.35.53-1.6 1.15-.32 1.64l4.67 1.46 10.67-6.64c.66-.4.87-.03.44.36l-8.37 7.59-.33 4.65c.48 0 .72-.22 1.01-.5l2.26-2.19 4.73 3.52c.93.52 1.69.23 1.92-.97l3-14.14c.15-.7.16-1.4-.15-1.68Z"/></g>
+      <g id="i-git"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.4c.57.11.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.27-1.69-1.27-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.77 1.18 1.77 1.18 1.02 1.77 2.7 1.26 3.35.96.1-.74.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.35.78 1.04.78 2.13v3.27c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/></g>
+    </defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="На главную, raydenoir"><img width="28" height="28" src="./assets/symbol.svg" alt=""><span class="signature">raydeno<span class="dot">i</span>r</span></a>
+      <button type="button" class="motion" id="motion" aria-pressed="false" aria-label="Остановить анимацию" title="Остановить анимацию" data-play="Включить анимацию" data-pause="Остановить анимацию" hidden>
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path class="pause-icon" stroke-width="3.5" d="M8 5v14m8-14v14"/><use class="start-icon" href="#i-play"/></svg>
+      </button>
+      <a class="locale" lang="ru" hreflang="en" aria-label="English" title="English" href="./en.html">EN</a>
+      <a class="download resume-link" href="./resume.html">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h6"/></svg>Резюме
+      </a>
+      <nav aria-label="Разделы"><a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#education">Образование</a></nav>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap story" id="story">
+      <div class="narrative">
+        <section class="hero" id="hero" data-scene="identity" aria-labelledby="name">
+          <div class="intro">
+            <h1 id="name" aria-label="raydenoir"><span class="signature">raydeno<span class="dot">i</span>r</span></h1>
+            <p class="focus">Я Никита, можно просто Ray.</p>
+            <p class="summary">Инженер. Проектирую и автоматизирую, пишу на Python, интересуюсь Rust, <span class="compound">ИИ-агентами</span> и финансами.</p>
+            <p class="summary personal"><span class="compound">Диктор-самоучка</span>. Неравнодушен к <span class="compound">саунд-дизайну</span> и китайской кухне.</p>
+            <template id="formal-default"><p class="focus">Никита <span class="slash">/</span> Бэкенд и прикладной ИИ</p><p class="summary">Разрабатываю сервисы на Python. В SaleBot работал над CRM и сервисом таблиц. Для сети магазинов автоматизировал сбор и обработку фотографий товаров.</p><p class="summary personal"><a class="example" href="#retail">Как программа обработала 122 <span class="compound">из 127 фото<svg aria-hidden="true" focusable="false" class="i i-arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></a></p></template><template id="formal-backend"><p class="focus">Никита <span class="slash">/</span> Бэкенд и автоматизация</p><p class="summary">Для сети магазинов автоматизировал обновление каталога в WooCommerce. В продуктовой команде SaleBot разрабатывал API и веб-интерфейсы для CRM.</p><p class="summary personal"><a class="example" href="#catalog">Как сократил обновление каталога с 90 <span class="compound">до 5 минут<svg aria-hidden="true" focusable="false" class="i i-arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></a></p></template><template id="formal-ai"><p class="focus">Никита <span class="slash">/</span> Прикладной ИИ</p><p class="summary">Для отдела продаж внедрил анализ звонков на Python. После каждого разговора руководитель получал в CRM краткое содержание и оценку работы менеджера.</p><p class="summary personal"><a class="example" href="#speech">От записи разговора до отчёта в <span class="compound">CRM<svg aria-hidden="true" focusable="false" class="i i-arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></a></p></template>
+            <script>
+            (()=>{
+              const root=document.documentElement,params=new URLSearchParams(location.search);
+              if(params.get('formal')!=='1'&&root.dataset.formal!=='1')return;
+              const focus=params.get('focus'),mode=focus==='ai'||focus==='backend'?focus:'default';
+              const intro=document.currentScript.parentElement;
+              const lead=document.getElementById('formal-'+mode).content;
+              for(const p of intro.querySelectorAll('p'))p.remove();
+              intro.append(lead.cloneNode(true));
+              root.classList.add('formal');
+            })();
+            </script>
+            <div class="actions">
+              <a class="action" href="https://t.me/raydenoir" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i" viewBox="0 0 24 24"><use href="#i-plane"/></svg>Написать в Telegram</a>
+              <a class="link git" href="https://github.com/raydenoir" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i" viewBox="0 0 24 24"><use href="#i-git"/></svg>GitHub<svg aria-hidden="true" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+            </div>
+          </div>
+          <div class="poster" aria-hidden="true">
+            <img src="./assets/identity.webp" alt="" width="1336" height="1035" fetchpriority="high">
+          </div>
+          <div class="dock">
+            <a class="next" href="#experience"><svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>Опыт работы</a>
+          </div>
+        </section>
+        <section id="experience" aria-labelledby="experience-title">
+          <h2 class="sr" id="experience-title">Опыт работы</h2>
+          
+    <article class="case" id="salebot" aria-labelledby="h-salebot" data-scene="salebot">
+      <div class="case-text">
+        <div class="date">Ноябрь 2024 – июль 2025</div>
+        <h3 id="h-salebot">Разработка платформы SaleBot</h3>
+        <p>В SaleBot переработал логику конструктора воронок продаж. Например, онлайн-школа может настроить проверку оплаты после заявки на курс. Если оплата прошла, сервис откроет первый урок, а если нет, отправит напоминание.</p><p>Разрабатывал сервис таблиц на FastAPI и дорабатывал основной бэкенд на Ruby on Rails. На JavaScript писал интерфейсы CRM, канбан-досок и образовательной платформы.</p><p>Вместе с техподдержкой разбирал обращения клиентов и исправлял ошибки в обмене данными между интерфейсом и API.</p>
+      </div>
+      <div class="poster" aria-hidden="true"><img src="./assets/salebot.webp" width="1700" height="1318" alt="" loading="lazy"></div>
+    </article>
+    <article class="case" id="speech" aria-labelledby="h-speech" data-scene="speech">
+      <div class="case-text">
+        <div class="date">Февраль 2025 – апрель 2025</div>
+        <h3 id="h-speech">Анализ звонков для отдела продаж</h3>
+        <p>Параллельно с работой в SaleBot разработал для компании в сфере недвижимости сервис анализа звонков. Руководитель отдела продаж получал в CRM краткое содержание разговора и оценку работы менеджера.</p><p>Вместе с заказчиком определил критерии оценки. Для распознавания речи и разделения реплик подключил ElevenLabs. Через OpenAI API определял роли собеседников и проверял, как менеджер провёл разговор.</p><p>Сервис обрабатывал <strong>больше пяти часов записей в день</strong>. Я сохранял результаты каждого этапа. Если запрос к OpenAI завершался ошибкой, сервис повторял его с готовой расшифровкой.</p>
+      </div>
+      <div class="poster" aria-hidden="true"><img src="./assets/speech.webp" width="1700" height="1318" alt="" loading="lazy"></div>
+    </article>
+    <article class="case" id="retail" aria-labelledby="h-retail" data-scene="retail">
+      <div class="case-text">
+        <div class="date">Май 2026 – декабрь 2026</div>
+        <h3 id="h-retail">Фотографии товаров для сети магазинов</h3>
+        <p>Для сети магазинов разработал и внедрил сервис сбора фотографий на FastAPI и PostgreSQL. Сотрудники получают задания в Telegram и фотографируют товары с телефона. Сервис связывает снимки с артикулами из Excel и карточками в WooCommerce.</p><p>Для обработки снимков написал программу на Python с OpenCV. Она выравнивает товар в кадре, приводит снимки к одному масштабу и достраивает фон по краям.</p><p>В тестовой выгрузке программа автоматически подготовила <strong>122 из 127 фотографий</strong>. Ещё пять отправила на проверку. В галерее можно сравнить результат с оригиналом, поправить снимок и одобрить его.</p>
+      </div>
+      <div class="poster" aria-hidden="true"><img src="./assets/retail.webp" width="1700" height="1318" alt="" loading="lazy"></div>
+    </article>
+    <article class="case" id="catalog" aria-labelledby="h-catalog" data-scene="catalog">
+      <div class="case-text">
+        <div class="date">Декабрь 2026</div>
+        <h3 id="h-catalog">Обновление каталога в WooCommerce</h3>
+        <p>Для той же сети магазинов разработал плагин WooCommerce. Полный цикл обновления каталога из <strong>8 000 с лишним товаров</strong> вместе с подготовкой и проверкой сократился <strong>с 90 до 5 минут</strong>.</p><p>Раньше сотрудники обнуляли остатки по всему каталогу и загружали их заново. Теперь плагин сверяет цены и остатки по артикулам, а сотрудник проверяет и подтверждает список изменений.</p><p>Плагин обновляет только изменившиеся позиции и сам подбирает размер пакета. По наблюдениям в магазине, сам импорт стал <strong>примерно в 40 раз быстрее</strong>.</p><span class="sr">14 декабря четыре импорта заняли в сумме 24 минуты 42 секунды. 20 декабря с новым плагином от первой до последней из 213 записей прошло 36 секунд.</span>
+        <details class="trial" id="catalog-test">
+          <summary class="link">Сравнить оба способа на 49 товарах<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="explanation">Взял 49 артикулов из рабочей выгрузки. У трёх изменил цену и наличие. Штатный импорт обнулил остатки у всех 49, затем вернул в продажу 45. Итого <strong>94 сохранения</strong>. Плагину хватило <strong>трёх</strong>. В этом тесте плагин справился <strong>в 32 раза быстрее</strong> (63 мс против 2 034 мс). Итоговые цены и остатки совпали.</div>
+        </details>
+      </div>
+      <div class="poster" aria-hidden="true"><img src="./assets/catalog.webp" width="1700" height="1318" alt="" loading="lazy"><img class="trial-plate" src="./assets/trial.webp" width="1700" height="1318" alt="" loading="lazy"></div>
+    </article>
+        </section>
+      </div>
+      <div class="rail" aria-hidden="true">
+        <div class="monitor"><canvas id="display" width="1000" height="775"></canvas></div>
+      </div>
+    </div>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Избранные проекты</h2>
+        
+    <article class="featured" id="marketplace" aria-labelledby="h-marketplace">
+      <canvas class="proof" data-visual="profit" width="1280" height="800" aria-hidden="true" style="background-image:url(./assets/profit.webp)"></canvas>
+      <div class="description">
+        <h3 id="h-marketplace">Прибыль на Ozon и Wildberries</h3>
+        <p>Сделал отчёт для продавцов на двух маркетплейсах. В нём видно, из каких партий списали товар и сколько осталось после закупки, комиссии, логистики и рекламы.</p>
+        <p>Если внести пропущенную закупку задним числом, отчёт покажет, как изменится прибыль по каждой продаже, ещё до сохранения. В демо можно проверить это на закупке от 2 декабря.</p>
+        <div class="stack">Python / SQLite / Pyodide</div>
+      </div>
+      <div class="project-links"><a class="action" href="https://raydenoir.github.io/marketplace-analytics/" target="_blank" rel="noopener noreferrer">Открыть демо<span class="sr"> • Прибыль на Ozon и Wildberries</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/marketplace-analytics" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Прибыль на Ozon и Wildberries</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/marketplace-analytics/blob/main/check_fifo.py" target="_blank" rel="noopener noreferrer">Проверка FIFO<span class="sr"> • Прибыль на Ozon и Wildberries</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+    </article>
+        <div class="more" id="more">
+    <article class="item community" id="ena" aria-labelledby="h-ena">
+      <div class="ena-frame"><picture><source media="(max-width:1130px)" srcset="./assets/ena-small.svg"><img class="ena-portrait" src="./assets/ena.svg" width="600" height="480" alt="Эна из Dream BBQ"></picture></div>
+      <div class="description">
+        <div class="date ena-release">Апрель 2025<span>Windows / Linux / macOS</span></div><h3 id="h-ena">Русификатор ENA: Dream BBQ</h3>
+        <p><strong>Собрал команду и руководил локализацией.</strong> Мы перевели диалоги, интерфейс и надписи на иллюстрациях.</p>
+        <p>Встроил в игру перевод и кириллические шрифты. Выпустил русификатор и обновлял его после патчей. Вёл сообщество и отвечал за продвижение.</p><div class="ena-reach"><strong>100 000+</strong> <span>просмотров поста о релизе в Telegram</span></div>
+        
+      </div>
+      <div class="project-links"><a class="action" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3459525243" target="_blank" rel="noopener noreferrer">Инструкция в Steam<span class="sr"> • Русификатор ENA: Dream BBQ</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://t.me/schizoray/18" target="_blank" rel="noopener noreferrer">Пост о релизе<span class="sr"> • Русификатор ENA: Dream BBQ</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+    </article>
+    <article class="item compact" id="stockroom" aria-labelledby="h-stockroom">
+      <canvas class="proof" data-visual="orders" width="800" height="432" aria-hidden="true" style="background-image:url(./assets/orders.webp)"></canvas>
+      <div class="description">
+        <h3 id="h-stockroom">Резервирование товаров</h3>
+        <p>Разработал сервис заказов, в котором несколько покупателей могут одновременно резервировать один товар. Интеграционный тест проверяет, что сумма резервов не превышает остаток на складе.</p>
+        <p>Блокировку остатков, создание заказа и резервирование объединил в одну транзакцию PostgreSQL.</p>
+        
+      </div>
+      <div class="project-links"><a class="link" href="https://github.com/raydenoir/stockroom/blob/main/tests/test_concurrency.py#L12-L41" target="_blank" rel="noopener noreferrer">Тест<span class="sr"> • Резервирование товаров</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/stockroom" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Резервирование товаров</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/stockroom/blob/main/bench/README.md" target="_blank" rel="noopener noreferrer">Замеры k6<span class="sr"> • Резервирование товаров</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+    </article>
+    <article class="item compact" id="smysl" aria-labelledby="h-smysl">
+      <canvas class="proof" data-visual="search" width="800" height="432" aria-hidden="true" style="background-image:url(./assets/search.webp)"></canvas>
+      <div class="description">
+        <h3 id="h-smysl">Иллюстрации по тексту</h3>
+        <p>Сделал редактор, который по описанию собирает иллюстрацию из объектов Figma. В готовом SVG каждый элемент можно менять отдельно.</p>
+        <p>На 300 синтетических запросах модель ранжирования верно подобрала весь набор объектов в 278 случаях (92,7%). Исходные правила справились с 248 (82,7%).</p>
+        
+      </div>
+      <div class="project-links"><a class="link" href="https://github.com/raydenoir/smysl/blob/main/examples/education-album.svg" target="_blank" rel="noopener noreferrer">Пример SVG<span class="sr"> • Иллюстрации по тексту</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/smysl" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Иллюстрации по тексту</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/smysl/blob/main/benchmarks/README.md#%D1%87%D1%82%D0%BE-%D0%B4%D0%B0%D1%91%D1%82-%D1%80%D0%B0%D0%BD%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%BE%D0%B2" target="_blank" rel="noopener noreferrer">Результаты теста<span class="sr"> • Иллюстрации по тексту</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+    </article>
+    <article class="item compact" id="webhooks" aria-labelledby="h-webhooks">
+      <canvas class="proof" data-visual="events" width="800" height="432" aria-hidden="true" style="background-image:url(./assets/events.webp)"></canvas>
+      <div class="description">
+        <h3 id="h-webhooks">Доставка вебхуков</h3>
+        <p>Разработал сервис на FastAPI, Celery и RabbitMQ. В тесте воспроизвёл ситуацию, когда получатель записал событие, но ответ потерялся.</p>
+        <p>Сервис повторил запрос с тем же ID. Так получатель распознал дубликат и выполнил действие один раз.</p>
+        
+      </div>
+      <div class="project-links"><a class="link" href="https://github.com/raydenoir/webhook-delivery-service/blob/main/tests/test_celery.py#L193-L232" target="_blank" rel="noopener noreferrer">Тест<span class="sr"> • Доставка вебхуков</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/webhook-delivery-service" target="_blank" rel="noopener noreferrer">Код<span class="sr"> • Доставка вебхуков</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="link" href="https://github.com/raydenoir/webhook-delivery-service/blob/main/tests/receiver.py" target="_blank" rel="noopener noreferrer">Получатель<span class="sr"> • Доставка вебхуков</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div>
+    </article></div>
+      </div>
+    </section>
+    <section id="education" class="wrap" aria-labelledby="education-title">
+      <h2 id="education-title">Образование</h2>
+      <div class="school">
+        <div class="date">2022 - 2026</div>
+        <h3><img src="./assets/innopolis.png" alt="" width="44" height="44">Университет Иннополис</h3>
+        <p>Бакалавриат «Информатика и вычислительная техника»</p>
+        <p>В команде университета разрабатывал поиск по учебным материалам и документам. Отвечал за поисковый API на FastAPI.</p>
+        <a class="link uni" href="https://capstone.innopolis.university/docs/2024/one-zero-eight/#tech-stack-and-team-allocation" target="_blank" rel="noopener noreferrer">Проект на сайте университета<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="language">
+        <h3>Английский C2</h3>
+        <p>Все четыре года в Иннополисе учился на английском и на нём же написал диплом.</p>
+        <p>Регулярно общаюсь на английском, читаю научные статьи и документацию. В свободное время тоже чаще выбираю англоязычный контент.</p>
+      </div>
+      <div class="thesis">
+        <p class="date">Дипломная работа</p>
+        <h3>Поведенческий анализ веб-трафика для автоматизированного выявления бот-активности</h3>
+        <p>Сравнил шесть вариантов моделей машинного обучения на данных CSE-CIC-IDS2018. Проверял, можно ли выявить трафик ботнетов по статистике соединений. На сбалансированной выборке лидировал HistGradientBoosting, при исходном соотношении классов лучше показал себя Random Forest.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap end">
+      <a class="link" href="https://t.me/raydenoir" target="_blank" rel="noopener noreferrer">Telegram @raydenoir<svg aria-hidden="true" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      <a class="link" href="https://github.com/raydenoir" target="_blank" rel="noopener noreferrer">GitHub<svg aria-hidden="true" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      <div class="noodle-mark" aria-hidden="true">
+  <canvas width="704" height="512"></canvas>
+  <style>
+    @media screen {
+      footer:has(.noodle-mark){border:0;margin-top:-30px}
+      .end:has(.noodle-mark){
+        display:grid;grid-template-columns:max-content 1fr max-content;gap:0 34px;
+        padding:0 0 20px;align-items:center;
+      }
+      .noodle-mark{
+        grid-area:1/1/2/-1;position:relative;pointer-events:none;
+        --art:clamp(176px,14.2vw,216px);margin:0 0 7px;
+      }
+      .noodle-mark::before{
+        content:"";position:absolute;bottom:9.375%;left:0;right:0;height:1px;
+        background:linear-gradient(to right,var(--rule) 44%,#743328 49.6%,#743328 50.4%,var(--rule) 56%);
+      }
+      .noodle-mark canvas{position:relative;display:block;width:var(--art);height:auto;margin:auto}
+      .end:has(.noodle-mark) a{width:max-content}
+      @media(max-width:720px){
+        footer:has(.noodle-mark){margin-top:-20px}
+        .end:has(.noodle-mark){column-gap:12px}
+        .end:has(.noodle-mark) .link{font-size:13px;gap:6px}
+        .noodle-mark{--art:184px}
+        .end .noodle-mark+.back{grid-area:2/3}
+      }
+      @media(max-width:379px){
+        .end:has(.noodle-mark){grid-template-columns:1fr max-content;gap:0 12px}
+        .end .noodle-mark+.back{grid-area:2/2}
+      }
+    }
+    @media print,(scripting:none){.noodle-mark{display:none}}
+  </style>
+  <script>
+  (()=>{
+    'use strict';
+    const mark=document.currentScript.parentElement;
+    if(document.documentElement.classList.contains('formal')){mark.remove();return}
+    const screen=mark.querySelector('canvas'),out=screen.getContext('2d');
+    if(!out){mark.hidden=true;return}
+    const W=82,H=60,N=W*H,ink=new Uint8Array(N);
+    const colors=['','#fff2d6','#fa372e','#d1ab83','#ad211f','#773030','#38201f','#efe8d4','#ff6a46','#8c1917','#0a0909','#fff8e6','#7f6a58'];
+    const lights=document.createElement('canvas');
+    lights.width=screen.width;lights.height=screen.height;
+    const lit=lights.getContext('2d');
+    const halo=document.createElement('canvas'),source=document.createElement('canvas');
+    halo.width=source.width=screen.width/4;halo.height=source.height=screen.height/4;
+    const bloom=halo.getContext('2d'),soft=source.getContext('2d');
+    const pixel=new Path2D();
+    pixel.roundRect(-3.29,-3.29,6.58,6.58,.62);
+    const cells=Array.from(ink,(_,i)=>{
+      const x=i%W-36,y=(i/W|0)-H/2+.5;
+      const path=new Path2D();
+      path.addPath(pixel,new DOMMatrix([1,0,0,1,352+8*x,256+8*y]));
+      return path;
+    });
+    function dot(x,y,c=1){
+      x=Math.round(x);y=Math.round(y);
+      if(x>=0&&y>=0&&x<W&&y<H)ink[y*W+x]=c;
+    }
+    function row(y,a,b,c=1){for(let x=a;x<=b;x++)dot(x,y,c)}
+    const stamp=[
+      '###########',
+      '.....#.....',
+      '....#......',
+      '.#########.',
+      '.#.#...#.#.',
+      '.#.#####.#.',
+      '.#.#...#.#.',
+      '.#.#####.#.',
+      '.#.#...#.#.',
+      '.#########.'
+    ];
+    function paint(t){
+      ink.fill(0);
+      const mid=36,edge=x=>Math.round(3*(Math.abs(x)/24)**2.7);
+      const widths=[24,24,24,23,23,22,22,21,21,20,19,18,17,16,15,13,11];
+      row(54,mid-9,mid+9,9);row(55,mid-9,mid+9,2);
+      for(const [j,w] of widths.entries()){
+        const y=37+j;
+        for(let x=-w;x<=w;x++){
+          const h=y-41+edge(x);
+          const shade=x>w*.78||j>14;
+          let n=shade?9:4;
+          if(h===0)n=7;
+          if(h===1||h===6)n=9;
+          if(Math.abs(x)>8&&h>=3&&h<=5){
+            const u=(Math.abs(x)-9)%8;
+            if(h===3?u<=4:h===4?(u===0||u===4):u===0||u>=4)n=shade?12:3;
+          }
+          if(h>6&&j<15)n=shade?4:2;
+          if(Math.abs(x)<8&&h>=1)n=9;
+          dot(mid+x,y,n);
+        }
+      }
+      for(let j=0;j<stamp.length;j++)for(let i=0;i<11;i++)
+        if(stamp[j][i]==='#')dot(mid-5+i,43+j,1);
+      for(let x=-24;x<=24;x++){
+        const d=edge(x),top=32+d,bottom=41-d;
+        for(let j=top;j<=bottom;j++){
+          dot(mid+x,j,j===top||j===bottom||Math.abs(x)===24?7:j===top+1||Math.abs(x)>=23?4:10);
+        }
+        if(Math.abs(x)<21)dot(mid+x,bottom-2,4);
+      }
+      const cycle=t/6*Math.PI*2;
+      const ease=v=>v<0?0:v>1?1:v*v*(3-2*v);
+      const u=(t/6+.19)%1;
+      const lift=ease(u/.36)-ease((u-.56)/.38);
+      const grip=Math.round(30+5*(1-lift)+.6*Math.sin(cycle));
+      const y=Math.round(24-lift*9+.45*Math.sin(cycle*2));
+      const tip=grip-6;
+      const support=x=>y-Math.round((x-tip)*.075);
+      for(let x=tip;x<=grip+38;x++){
+        const h=y-3-Math.round((x-tip)*.171);
+        dot(x,h,2);dot(x,h+1,4);
+      }
+      function strand(x,start,end,side,shade,loose=false){
+        let last=x;
+        for(let j=start;j<=end;j++){
+          const f=(j-start)/(end-start);
+          const sway=Math.sin(f*Math.PI)*(.87*Math.sin(7.7*f-cycle+side*.4)+1.2*Math.cos(cycle-2*f));
+          const dx=loose ? sway*.4+1.3*f*Math.cos(cycle-.9*f)+.6*f
+                         : sway+side*f*f*1.6+f*f*lift*2;
+          const pos=Math.max(last-1,Math.min(last+1,Math.round(x+dx)));
+          row(j,pos,pos+1,shade);last=pos;
+        }
+        return last;
+      }
+      const roots=[grip-1,grip+6];
+      const tail=strand(roots[0]+3,support(roots[0]+3)-1,37,-.2,12);
+      const looseEnd=y+8+Math.round(2*lift);
+      const short=strand(roots[1]+3,support(roots[1]+3)-1,looseEnd,1,3,true);
+      dot(short,looseEnd+1,3);
+      row(37,tail-1,tail+2,12);
+      for(let x=tip;x<=grip+39;x++){
+        const h=support(x);
+        dot(x,h,2);dot(x,h+1,2);
+      }
+      for(const [n,x] of roots.entries()){
+        const h=support(x);
+        row(h-2,x+1,x+3,1);
+        row(h-1,x+2,x+4,3);
+        const end=strand(x,h-1,38,n?1:-1,1);
+        row(38,n?end:end-4,n?end+4:end,3);
+        if(n)row(37,end+4,end+6,3);
+      }
+      lit.clearRect(0,0,lights.width,lights.height);
+      for(let i=0;i<N;i++)if(ink[i]){lit.fillStyle=colors[ink[i]];lit.fill(cells[i])}
+      out.clearRect(0,0,screen.width,screen.height);out.drawImage(lights,0,0);
+      soft.clearRect(0,0,source.width,source.height);
+      soft.drawImage(lights,0,0,source.width,source.height);
+      bloom.clearRect(0,0,halo.width,halo.height);
+      bloom.globalCompositeOperation='screen';
+      for(const [blur,gain] of [[1,.29],[3,.18]]){
+        bloom.globalAlpha=gain;bloom.filter='blur('+blur+'px)';bloom.drawImage(source,0,0);
+      }
+      out.save();out.globalCompositeOperation='screen';
+      out.drawImage(halo,0,0,screen.width,screen.height);
+      out.restore();
+    }
+    const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+    let visible=false,timer=0,frame=0;
+    function sync(){
+      const body=document.body.classList;
+      const on=visible&&!document.hidden&&!body.contains('paused')&&(!reduce.matches||body.contains('allow-motion'));
+      if(on&&!timer)timer=setInterval(()=>{frame=(frame+1)%72;paint(frame/12)},1000/12);
+      if(!on&&timer){clearInterval(timer);timer=0}
+    }
+    paint(0);
+    if('IntersectionObserver'in window){
+      new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(mark);
+    }else{visible=true;sync()}
+    document.addEventListener('visibilitychange',sync);
+    window.addEventListener('motionchange',sync);
+    reduce.addEventListener('change',sync);
+  })()
+  </script>
+</div>
+
+      <a class="link back" href="#top">Наверх<svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

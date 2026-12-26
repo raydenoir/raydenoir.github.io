@@ -1,0 +1,10 @@
+.vista{position:relative;aspect-ratio:8/3;isolation:isolate}
+.vista img,.vista canvas{position:absolute;width:100%;height:100%;inset:0;mask-image:linear-gradient(to right,transparent,#000 6% 94%,transparent)}
+.vista canvas{visibility:hidden}
+.vista.ready canvas{visibility:visible}
+.vista.ready img{visibility:hidden}
+.local-time{position:absolute;left:5.5%;bottom:3.5%;width:clamp(54px,14%,80px);color:#e8e6e2}
+.local-time time,.local-time svg{display:block;width:100%}
+.local-time svg{filter:drop-shadow(0 0 3px #ffffff38)}
+.local-time[hidden]{display:none}
+@media print{.vista{display:none!important}}

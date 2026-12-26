@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" id="top" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Python Backend Developer · Nikita / raydenoir</title>
+  <link rel="alternate" hreflang="ru" href="./resume.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./routes.js"></script>
+  <link rel="stylesheet" href="./vista.css">
+  <link rel="stylesheet" href="./resume.css">
+  <script defer src="./vista.js"></script>
+  <script defer src="./resume.js"></script>
+</head>
+<body class="cv" data-cv="backend">
+  <svg class="icons" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="i-out"><path d="M5 19 19 5M5 5h14v14"/></g>
+      <g id="i-arrow"><path d="M2 12h20m-8-8 8 8-8 8"/></g>
+      <g id="i-save"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></g>
+      <g id="i-play"><path d="M5 3.5 20 12 5 20.5Z" fill="currentColor" stroke="none"/></g>
+      <g id="i-plane"><path fill="currentColor" stroke="none" d="M21.94 3.47c-.48-.42-1.42-.2-2.37.17L2.41 10.37c-1.35.53-1.6 1.15-.32 1.64l4.67 1.46 10.67-6.64c.66-.4.87-.03.44.36l-8.37 7.59-.33 4.65c.48 0 .72-.22 1.01-.5l2.26-2.19 4.73 3.52c.93.52 1.69.23 1.92-.97l3-14.14c.15-.7.16-1.4-.15-1.68Z"/></g>
+      <g id="i-git"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.4c.57.11.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.27-1.69-1.27-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.77 1.18 1.77 1.18 1.02 1.77 2.7 1.26 3.35.96.1-.74.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.35.78 1.04.78 2.13v3.27c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/></g>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="link home" href="./en.html"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg>Portfolio</a>
+      <nav aria-label="Sections">
+        <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a>
+      </nav>
+      <a class="locale" lang="en" hreflang="ru" aria-label="Russian" title="Russian" href="./resume.html">RU</a>
+      <a class="download" href="./resume-en.pdf" download="raydenoir-resume-en.pdf"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-save"/></svg>Download PDF</a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main class="wrap cv-body" id="main" tabindex="-1">
+    <div class="identity">
+      <div class="vista">
+        <img src="./assets/panorama.webp" alt="" width="1408" height="528">
+        <canvas id="vista" width="1408" height="528" aria-hidden="true"></canvas>
+        <div class="local-time" hidden><span class="sr">Local time</span><time data-time></time></div>
+      </div>
+      <h1 aria-label="Résumé. Nikita, raydenoir"><span class="signature">raydeno<span class="dot">i</span>r</span></h1>
+      <p class="role"><strong>Nikita</strong><span> / </span>Python Backend Developer</p>
+      <div class="versions" role="group" aria-label="Résumé focus"><a href="./resume-en.html" aria-current="page">Backend</a><a href="./resume-ai-en.html">Applied AI</a></div>
+      <div class="contacts">
+        <a class="action" href="https://t.me/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plane"/></svg>Telegram<span class="print-handle"> @raydenoir</span></a>
+        <a class="link git" href="https://github.com/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-git"/></svg><span class="web-handle">GitHub</span><span class="print-handle">github.com/raydenoir</span><svg class="i i-out" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="skills">
+        <h2>Technologies</h2>
+        <ul aria-label="Technology examples"><li><a href="#retail">Python</a></li><li><a href="#retail">FastAPI</a></li><li><a href="#retail">PostgreSQL</a></li><li><a href="#webhooks">RabbitMQ</a></li><li><a href="#speech">OpenAI API</a></li><li><a href="#retail">OpenCV</a></li><li><a href="#webhooks">Celery</a></li><li><a href="#retail">Docker</a></li></ul>
+      </div>
+    </div>
+    <div class="history">
+      <section id="experience" aria-labelledby="cv-exp"><h2 id="cv-exp">Work experience</h2>
+        <article id="retail" class="cv-entry" aria-labelledby="retail-heading">
+              <h3 id="retail-heading">Software development for a retail chain</h3>
+              <div class="entry-line meta"><span>Python Developer</span><span class="when">May 2026 – Dec 2026</span></div>
+              <p>I built and deployed a <mark data-skill="Python">Python</mark> and <mark data-skill="FastAPI">FastAPI</mark> service for collecting product photos. I worked with store staff and managers to understand how they assigned products and approved photos, then linked SKUs in Excel to WooCommerce listings.</p><ul class="accomplishments"><li>Built a WooCommerce plugin that cut the time to update a catalog of <strong>8,000+</strong> products <strong>from 90 to 5 minutes</strong>. It syncs only the SKUs that changed and adjusts the batch size automatically.</li><li>Designed the REST API and <mark data-skill="PostgreSQL">PostgreSQL</mark> schema. Implemented photo assignments by SKU, mobile uploads, review and export.</li><li>Set up staff permissions and made requests safe to retry so that unstable connections would not cause duplicate records.</li><li>Moved photo capture from a Telegram Mini App to a web app so staff could use their phones’ native cameras. Added automatic image compression.</li><li>Built a <mark data-skill="Python">Python</mark> and <mark data-skill="OpenCV">OpenCV</mark> tool to align products, standardize their scale and extend backgrounds in product photos. On a test batch, it processed <strong>122 of 127</strong> photos automatically and flagged the other five for review.</li><li>Used pytest to test SKU imports, access controls and photo exports. Deployed the service with <mark data-skill="Docker">Docker</mark> and set up a second server for staff who could not reach it over mobile networks.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · <mark data-skill="PostgreSQL">PostgreSQL</mark> · SQLAlchemy · <mark data-skill="Docker">Docker</mark> · pytest · Telegram Mini App · WooCommerce · PHP · JavaScript · MySQL · <mark data-skill="OpenCV">OpenCV</mark></p><div class="cv-links"><a class="cv-link" href="./en.html#retail">Photo processing<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./en.html#catalog-test">Import comparison<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="salebot" class="cv-entry" aria-labelledby="salebot-heading">
+              <h3 id="salebot-heading">Salebot.pro</h3>
+              <div class="entry-line meta"><span>Full-stack Developer</span><span class="when">Nov 2024 – Jul 2025</span></div>
+              <p>I worked on the SaleBot product team, developing its CRM, sales funnel builder and learning platform. I wrote backend services in <mark data-skill="Python">Python</mark> and Ruby on Rails and built web interfaces in JavaScript.</p><ul class="accomplishments"><li>Developed and maintained a spreadsheet service in <mark data-skill="FastAPI">FastAPI</mark>. Fixed data exchange issues between the web interface and the API.</li><li>Reworked the sales funnel builder logic and optimized several areas of the platform, improving performance in those areas by <strong>30%</strong> on average.</li><li>Worked with the support team to investigate customer reports, reproduce bugs and verify fixes before releases. Participated in code reviews.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · <mark data-skill="PostgreSQL">PostgreSQL</mark> · Ruby on Rails · JavaScript · HTML · SCSS</p><div class="cv-links"><a class="cv-link" href="./en.html#salebot">View in portfolio<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="speech" class="cv-entry" aria-labelledby="speech-heading">
+              <h3 id="speech-heading">Sales call analysis for a real estate company</h3>
+              <div class="entry-line meta"><span>Python Developer</span><span class="when">Feb 2025 – Apr 2025</span></div>
+              <p>While working at SaleBot, I built and deployed a call analysis service for a separate client. It processed over <strong>five hours of recordings</strong> a day. The head of sales received a summary and an assessment of the rep’s performance in the CRM after each call.</p><ul class="accomplishments"><li>Agreed on call review criteria and the report format with the client.</li><li>Integrated ElevenLabs for transcription and speaker diarization. Used the <mark data-skill="OpenAI API">OpenAI API</mark> to identify each speaker’s role and analyze calls against the client’s criteria.</li><li>Built a REST API with <mark data-skill="FastAPI">FastAPI</mark> to start jobs, track progress and retrieve results. Added PDF report export.</li><li>Distributed recordings across workers, limited concurrent requests and configured delayed retries.</li><li>Saved intermediate results so that if an OpenAI request failed, the service could retry the analysis using the existing transcript without calling ElevenLabs again.</li></ul>
+              <p class="tools"><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · asyncio · REST API · <mark data-skill="Docker">Docker</mark> · <mark data-skill="OpenAI API">OpenAI API</mark> · ElevenLabs</p><div class="cv-links"><a class="cv-link" href="./en.html#speech">View in portfolio<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article>
+      </section>
+      <section id="projects" aria-labelledby="cv-projects"><h2 id="cv-projects">Independent backend projects</h2>
+        <div class="entry-line meta project-meta"><span>Python Developer</span><span class="when">Aug 2026 – Oct 2026</span></div><article id="stockroom" class="cv-entry"><h3>Stockroom · Order and inventory reservation service</h3>
+                <p>I combined order creation and stock reservation in a single <mark data-skill="PostgreSQL">PostgreSQL</mark> transaction. To prevent deadlocks, I locked inventory rows in a consistent order by product ID. I wrote integration tests for concurrent reservations and retries after a lost response.</p><div class="cv-links"><a class="cv-link" href="https://github.com/raydenoir/stockroom" target="_blank" rel="noopener noreferrer">Code<span class="sr"> • Stockroom · Order and inventory reservation service</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./en.html#stockroom">View in portfolio<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article><article id="webhooks" class="cv-entry"><h3>Webhook Delivery · Event delivery service</h3>
+                <p>I implemented event delivery with <mark data-skill="Celery">Celery</mark> and <mark data-skill="RabbitMQ">RabbitMQ</mark>, including retries and recovery from worker failures. In an integration test, I simulated a dropped connection after the receiver had saved the event and verified that the receiver handled the retry without duplicating the action.</p><div class="cv-links"><a class="cv-link" href="https://github.com/raydenoir/webhook-delivery-service" target="_blank" rel="noopener noreferrer">Code<span class="sr"> • Webhook Delivery · Event delivery service</span><svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a><a class="cv-link" href="./en.html#webhooks">View in portfolio<svg aria-hidden="true" focusable="false" class="i i-out" viewBox="0 0 24 24"><use href="#i-out"/></svg></a></div></article>
+      </section>
+      <section id="education" aria-labelledby="cv-education"><h2 id="cv-education">Education</h2>
+        <article class="cv-entry">
+          <div class="entry-line">
+            <h3><img src="./assets/innopolis.png" width="32" height="32" alt="">Innopolis University</h3>
+            <span class="when">2022–2026</span>
+          </div>
+          <p>Bachelor’s degree in Computer Science and Engineering. <strong>English C2.</strong> I completed all four years of coursework and wrote my thesis in English.</p>
+          <p><strong>Bachelor’s thesis.</strong> Behavioral Analysis of Web Traffic for Automated Bot Detection</p>
+        </article>
+        <article class="cv-entry" id="about">
+          <h3>About me</h3><p>I build <mark data-skill="Python">Python</mark> services for CRM systems and online stores. At SaleBot, I worked on the backend and web interfaces. For clients, I handled everything from the initial requirements to deployment and ongoing support.</p><p>I work primarily with <mark data-skill="FastAPI">FastAPI</mark> and <mark data-skill="PostgreSQL">PostgreSQL</mark> and use <mark data-skill="Celery">Celery</mark> and <mark data-skill="RabbitMQ">RabbitMQ</mark> for background jobs. I deploy and maintain my services on Linux.</p>
+        </article>
+        <article class="cv-entry" id="skills">
+          <h3>Core skills</h3>
+          <p><mark data-skill="Python">Python</mark> · <mark data-skill="FastAPI">FastAPI</mark> · <mark data-skill="PostgreSQL">PostgreSQL</mark> · SQL · REST API · SQLAlchemy · asyncio · <mark data-skill="RabbitMQ">RabbitMQ</mark> · <mark data-skill="Redis">Redis</mark> · <mark data-skill="Docker">Docker</mark> · Linux · Git · pytest · Pydantic · Alembic · <mark data-skill="Celery">Celery</mark> · CI/CD · GitHub Actions · HTTP · Nginx · gRPC · Kafka · OAuth 2.0 · Grafana · k6</p>
+        </article>
+      </section>
+      <div class="cv-foot">
+        <a class="link" href="./en.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>Portfolio</a>
+        <a class="link back" href="#top">Back to top<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
