@@ -595,12 +595,12 @@
      ctx.save();ctx.translate(141,109);ctx.rotate(rad);
      box(-30,-1,60,2,signal);box(-2,-2,5,5,light);ctx.restore();
      ctx.translate(0,90);
-     label(text('Готово','Ready'),111,59,12,mint);
-     label('122',109,86,28,light,690);
-     label(text('из 127','of 127'),111,101,12,light,520);
-     box(111,108,55,1,dim);
-     ctx.translate(110,122);ctx.scale(.93,1);
-     label(text('5 на проверку','5 to review'),0,0,9,'#ddd',570);
+     label(text('Автоматически','Automatic'),110,53,9,'#ddd',570);
+     label('122',109,78,26,light,690);
+     label(text('из 127','of 127'),111,92,12,light,520);
+     box(111,99,61,1,dim);
+     label(text('5 одобрены','5 approved'),110,112,10,mint,610);
+     label(text('без правок','No edits'),110,124,10,mint,610);
      ctx.restore();ctx.restore();
    };
    ctx.save();ctx.beginPath();ctx.rect(0,40,320,96);ctx.clip();
@@ -609,21 +609,21 @@
    ctx.restore();
  }
  function catalog(t){
-   const factor=40,angle=Math.PI*2/factor;
-   head(text('WOOCOMMERCE  /  ИМПОРТ','WOOCOMMERCE  /  IMPORT'),t);
+   const before=90,after=5,ticks=before/after,angle=Math.PI*2/ticks;
+   head(text('WOOCOMMERCE  /  КАТАЛОГ','WOOCOMMERCE  /  CATALOG'),t);
    const p=cycle(t,6.8),round=Math.round;
    const fill=smooth((p-.26)/1.20),roll=smooth((p-1.74)/1.31);
    const done=smooth((p-2.70)/.41),reset=smooth((p-6.21)/.59);
    const active=done*(1-reset),cx=57,cy=85;
-   const count=fill*factor*(1-roll)+roll;
+   const count=fill*ticks*(1-roll)+roll;
    function segment(i,inner,outer,width,color){
      ctx.save();ctx.translate(cx,cy);ctx.rotate(i*angle);
      box(-width/2,-outer,width,outer-inner,color);ctx.restore();
    }
-   for(let i=0;i<factor;i++){
+   for(let i=0;i<ticks;i++){
      const major=i===0&&roll>.45;
-     const c=major?mint:i<round(count)?'#f6f4ee':i%5===0?'#6a6a6a':'#434343';
-     segment(i,major?29:33,41,major?5:factor>30?1.9:3.1,c);
+     const c=major?mint:i<round(count)?'#f6f4ee':i%3===0?'#6a6a6a':'#434343';
+     segment(i,major?29:33,41,major?5:3.1,c);
    }
    ctx.save();ctx.globalAlpha=(1-smooth((p-2.64)/.2))*(1-reset);
    segment(count,1,29,1.9,light);
@@ -632,26 +632,24 @@
    ctx.save();ctx.globalAlpha=active;
    ctx.translate(0,round(10*(1-done)));
    ctx.textAlign='center';
-   type('≈',37,88,13,'#c7c7c7','Inter',600);
-   type(String(factor),56,90,21,light,'Inter',710);
-   type('×',76,89,14,mint,'Inter',600);
-   type(text('БЫСТРЕЕ','FASTER'),57,103,8,mint,'Plex');
+   type(String(after),57,89,24,light,'Inter',710);
+   type(text('МИН','MIN'),57,102,10,mint,'Plex');
    ctx.restore();
    const glint=(p-3.1)/3.2;
    if(active&&glint>0&&glint<1){
      ctx.save();ctx.globalAlpha=.6*Math.sin(glint*Math.PI)**2;
-     for(let i=1;i<factor;i++){
-       const k=i-glint*(factor+3);
-       if(k>-4&&k<=0)segment(i,33,41,factor>30?1.9:3.1,tone(240+k*40));
+     for(let i=1;i<ticks;i++){
+       const k=i-glint*(ticks+3);
+       if(k>-4&&k<=0)segment(i,33,41,3.1,tone(240+k*40));
      }
      ctx.restore();
    }
    const label=(s,x,y,size,c=light,w=600)=>type(s,x,y,size,c,'Inter',w);
-   label(text('4 импорта','4 imports'),110,53,10,'#c8c8c8',540);
-   label('24:42',109,75,21,light,640);
+   label(text('Было','Before'),110,53,11,'#c8c8c8',540);
+   label(before+text(' мин',' min'),109,75,18,light,640);
    box(110,82,61,1,'#515151');
-   label(text('213 записей','213 records'),110,96,10,mint,600);
-   label('00:36',109,121,21,mint,680);
+   label(text('Стало','After'),110,97,11,mint,600);
+   label(after+text(' мин',' min'),109,121,18,mint,680);
  }
  function trial(t){
    head(text('СОХРАНЕНИЯ ТОВАРОВ','SAVES PER IMPORT'),t);
