@@ -20,14 +20,14 @@
      if(next==='on '+location.href)root.dataset.motion='on';
    }catch{}
  }
- const option=focus==='ai'||focus==='backend'?focus:null;
- const emphasis=cv==='ai'?'ai':cv?(option?'backend':null):option;
+ const option=focus==='ai'||focus==='backend'||focus==='network'?focus:null;
+ const emphasis=cv==='network'?'network':cv==='ai'?'ai':cv?(option?'backend':null):option;
  if(!cv&&option){
    const head=q('#experience-title');
-   const order=option==='ai'?['speech','retail','catalog','salebot']:['salebot','speech','retail','catalog'];
+   const order=option==='network'?['retail','salebot','speech','catalog']:option==='ai'?['speech','retail','catalog','salebot']:['salebot','speech','retail','catalog'];
    const cases=order.map(id=>document.getElementById(id)).filter(Boolean);
    head.after(...cases);
-   const more=q('#more'), first=q('.featured'),lead=q(option==='ai'?'#smysl':'#stockroom');
+   const more=q('#more'), first=q('.featured'),lead=q(option==='network'?'#webhooks':option==='ai'?'#smysl':'#stockroom');
    if(lead&&first&&more&&first!==lead&&lead.classList.contains('compact')){
      first.before(lead);
      const community=more.querySelector('.community');
@@ -37,9 +37,9 @@
      lead.querySelector('.project-links a').className='action';
      if(option==='backend'&&q('#webhooks'))first.before(q('#webhooks'));
    }
-   if(option==='ai'){
+   if(option==='ai'||option==='network'){
      const link=q('.resume-link');
-     link.setAttribute('href',link.getAttribute('href').replace(/resume(-en)?\.html$/,'resume-ai$1.html'));
+     link.setAttribute('href',link.getAttribute('href').replace(/resume(-en)?\.html$/,'resume-'+option+'$1.html'));
    }
  }
  if(emphasis||formal){
@@ -87,7 +87,8 @@
  if(cv){
    for(const a of document.querySelectorAll('.versions a:not([aria-current])')){
      const dest=new URL(a.href);
-     dest.searchParams.set('focus',cv==='ai'?'backend':'ai');a.href=dest.href;
+     const mode=dest.pathname.includes('resume-network')?'network':dest.pathname.includes('resume-ai')?'ai':'backend';
+     dest.searchParams.set('focus',mode);a.href=dest.href;
    }
    const mobile=matchMedia('(max-width:720px)'),home=q('.home'),nav=q('.bar nav');
    const layout=()=>{if(mobile.matches)q('.download').after(nav);else home.after(nav)};

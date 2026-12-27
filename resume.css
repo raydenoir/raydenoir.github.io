@@ -2,7 +2,11 @@
 .cv header{border-bottom-color:#232323}
 .home .i,.cv-foot .link:first-child .i{transform:rotate(180deg)}
 .cv .download{order:initial;font-weight:580}
-.versions{display:flex;gap:23px;margin-top:12px}
+.versions{display:flex;flex-wrap:wrap;gap:0 clamp(12px,1.5vw,23px);margin-top:12px}
+.versions a{white-space:nowrap}
+@media (min-width:961px) and (max-width:1120px){.cv .versions{column-gap:11px}.cv .versions a{font-size:14px}}
+@media (min-width:721px) and (max-width:960px){.versions{max-width:54%}}
+@media (max-width:370px){.cv .versions{column-gap:10px}.cv .versions a{font-size:13px}}
 .versions a{display:flex;align-items:center;min-height:42px;font-size:15px;color:#aaa;font-weight:505;position:relative}
 .versions a[aria-current],.versions a:hover{color:var(--white)}
 .versions a[aria-current]:after{content:'';position:absolute;bottom:2px;left:0;right:0;height:2px;background:var(--signal)}
@@ -160,7 +164,7 @@
  .cv .history .accomplishments li,.cv .history .tools,.cv .history .meta,.cv #skills p{font:9.5pt/1.28 Inter,Arial,sans-serif!important;color:#111;letter-spacing:0;margin:3px 0 0}
  .cv .accomplishments li:before{background:#111}
  .cv .history .accomplishments li{padding-left:12px}
- .cv .history #projects{break-before:page}
+ .cv .history #projects:not(:first-child),.cv[data-cv="network"] .history #experience{break-before:page}
  .cv .history .meta{display:flex}
  .cv .history .cv-entry{break-inside:auto}
  .cv .history .cv-entry li{break-inside:avoid}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru" id="top" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Сетевой инженер · Linux и автоматизация · Никита / raydenoir</title>
+  <link rel="alternate" hreflang="en" href="./resume-network-en.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./routes.js"></script>
+  <link rel="stylesheet" href="./vista.css">
+  <link rel="stylesheet" href="./resume.css">
+  <script defer src="./vista.js"></script>
+  <script defer src="./resume.js"></script>
+</head>
+<body class="cv" data-cv="network">
+  <svg class="icons" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="i-out"><path d="M5 19 19 5M5 5h14v14"/></g>
+      <g id="i-arrow"><path d="M2 12h20m-8-8 8 8-8 8"/></g>
+      <g id="i-save"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></g>
+      <g id="i-play"><path d="M5 3.5 20 12 5 20.5Z" fill="currentColor" stroke="none"/></g>
+      <g id="i-plane"><path fill="currentColor" stroke="none" d="M21.94 3.47c-.48-.42-1.42-.2-2.37.17L2.41 10.37c-1.35.53-1.6 1.15-.32 1.64l4.67 1.46 10.67-6.64c.66-.4.87-.03.44.36l-8.37 7.59-.33 4.65c.48 0 .72-.22 1.01-.5l2.26-2.19 4.73 3.52c.93.52 1.69.23 1.92-.97l3-14.14c.15-.7.16-1.4-.15-1.68Z"/></g>
+      <g id="i-git"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.4c.57.11.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.27-1.69-1.27-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.77 1.18 1.77 1.18 1.02 1.77 2.7 1.26 3.35.96.1-.74.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.35.78 1.04.78 2.13v3.27c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/></g>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="link home" href="./index.html"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg>Портфолио</a>
+      <nav aria-label="Разделы"><a href="#projects">Проекты</a><a href="#experience">Опыт</a><a href="#education">Образование</a></nav>
+      <a class="locale" lang="ru" hreflang="en" aria-label="English" title="English" href="./resume-network-en.html">EN</a>
+      <a class="download" href="./resume-network.pdf" download="raydenoir-resume-network.pdf"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-save"/></svg>Скачать PDF</a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main class="wrap cv-body" id="main" tabindex="-1">
+    <div class="identity">
+      <div class="vista">
+        <img src="./assets/panorama.webp" alt="" width="1408" height="528">
+        <canvas id="vista" width="1408" height="528" aria-hidden="true"></canvas>
+        <div class="local-time" hidden><span class="sr">Системное время</span><time data-time></time></div>
+      </div>
+      <h1 aria-label="Резюме. Никита, raydenoir"><span class="signature">raydeno<span class="dot">i</span>r</span></h1>
+      <p class="role"><strong>Никита</strong><span> / </span>Сети, Linux и автоматизация</p>
+      <div class="versions" role="group" aria-label="Версия резюме"><a href="./resume.html">Backend</a><a href="./resume-ai.html">Прикладной ИИ</a><a href="./resume-network.html" aria-current="page">Сети и Linux</a></div>
+      <div class="contacts">
+        <a class="action" href="https://t.me/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plane"/></svg>Telegram<span class="print-handle"> @raydenoir</span></a>
+        <a class="link git" href="https://github.com/raydenoir" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-git"/></svg><span class="web-handle">GitHub</span><span class="print-handle">github.com/raydenoir</span><svg class="i i-out" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="skills">
+        <h2>Технологии</h2>
+        <ul aria-label="Примеры применения технологий"><li><a href="#vps">Linux</a></li><li><a href="#vps">Python</a></li><li><a href="#vps">VPN</a></li><li><a href="#vps">SSH</a></li><li><a href="#vps">Nginx</a></li><li><a href="#vps">systemd</a></li><li><a href="#retail">tcpdump</a></li><li><a href="#retail">Docker</a></li></ul>
+      </div>
+    </div>
+    <div class="history">
+      <section id="projects" aria-labelledby="cv-projects"><h2 id="cv-projects">Сетевые проекты</h2>
+<article class="cv-entry" id="vps" aria-labelledby="h-vps"><h3 id="h-vps">Администрирование Linux и настройка VPN</h3><div class="entry-line meta"><span>Собственные VPS</span><span class="when">С 2022 года</span></div><p>Администрирую серверы на <mark data-skill="Linux">Linux</mark>, управляю пользователями и правами доступа. Для <mark data-skill="VPN">VPN</mark> настроил маршрут через промежуточный узел, связанный с основным сервером по <mark data-skill="SSH">SSH</mark>-туннелю.</p><ul class="accomplishments"><li>Написал скрипт на <mark data-skill="Python">Python</mark> для развёртывания сетевого узла с <mark data-skill="Nginx">Nginx</mark> и выпуска TLS-сертификатов.</li><li>Для продления сертификатов настроил Certbot и таймер <mark data-skill="systemd">systemd</mark>.</li></ul></article>
+<article class="cv-entry" id="routing" aria-labelledby="h-routing"><h3 id="h-routing">Управление маршрутами и проверка конфигураций</h3><div class="entry-line meta"><span>Приложение для Windows</span><span class="when">Python · sing-box</span></div><p>Разработал приложение для управления маршрутами по доменам и процессам. Правило можно создать прямо из журнала соединений.</p><ul class="accomplishments"><li>Добавил проверку конфигурации перед сохранением. Если с новыми настройками сервис не запускается, приложение возвращает последнюю рабочую версию.</li><li>На локальном стенде автоматизировал проверку всех 12 переходов между четырьмя режимами. При смене маршрута проверял, что прямые TCP-соединения остаются открытыми и обмен по UDP продолжается.</li></ul></article>
+<article class="cv-entry" id="lan" aria-labelledby="h-lan"><h3 id="h-lan">Виртуальная локальная сеть</h3><div class="entry-line meta"><span>Клиент для Windows</span><span class="when">SoftEther VPN</span></div><p>Разработал <mark data-skill="VPN">VPN</mark>-клиент для объединения компьютеров в виртуальную локальную сеть. Участник подключается по приглашению, а клиент автоматически выбирает транспорт между Hysteria2 и VLESS с REALITY.</p></article>
+</section>
+<section id="experience" aria-labelledby="cv-experience"><h2 id="cv-experience">Опыт работы</h2>
+<article class="cv-entry" id="retail" aria-labelledby="h-retail"><h3 id="h-retail">Проектная разработка для розничной сети</h3><div class="entry-line meta"><span>Python-разработчик</span><span class="when">Май 2026 – декабрь 2026</span></div><p>Разработал сервис сбора фотографий товаров для сотрудников сети магазинов. Развернул его в <mark data-skill="Docker">Docker</mark> на <mark data-skill="Linux">Linux</mark>, настроил права доступа и сопровождал после запуска.</p><ul class="accomplishments"><li>Когда сервис перестал открываться через мобильный интернет, сравнил трафик на двух VPS с помощью <mark data-skill="tcpdump">tcpdump</mark>. TCP-соединение устанавливалось, но на целевом сервере в дампе не было TLS ClientHello.</li><li>Восстановил доступ через обратный <mark data-skill="SSH">SSH</mark>-туннель и настроил его запуск при загрузке сервера через <mark data-skill="systemd">systemd</mark>.</li><li>На <mark data-skill="Python">Python</mark> автоматизировал разбор логов интернет-магазина. Сопоставил пики нагрузки на процессор с активностью ботов и проверил правила фильтрации на запросах за неделю. Среди 52 073 совпадений не было запросов на оформление заказа.</li></ul><p class="tools">FastAPI · PostgreSQL · Docker · Linux · tcpdump · SSH</p></article>
+<article class="cv-entry" id="salebot" aria-labelledby="h-salebot"><h3 id="h-salebot">SaleBot</h3><div class="entry-line meta"><span>Fullstack-разработчик</span><span class="when">Ноябрь 2024 – июль 2025</span></div><p>В продуктовой команде разрабатывал API и интерфейсы CRM. Вместе с техподдержкой разбирал обращения пользователей, воспроизводил сбои в обмене данными между клиентом и сервером и проверял исправления перед релизами.</p><p class="tools">Python · FastAPI · Ruby on Rails · JavaScript · Git</p></article>
+</section>
+<section id="education" aria-labelledby="cv-education"><h2 id="cv-education">Образование</h2>
+        <article class="cv-entry">
+          <div class="entry-line">
+            <h3><img src="./assets/innopolis.png" width="32" height="32" alt="">Университет Иннополис</h3>
+            <span class="when">2022–2026</span>
+          </div>
+          <p>Бакалавриат «Информатика и вычислительная техника», кафедра кибербезопасности. <strong>Английский C2.</strong> Все четыре года в Иннополисе учился на английском и на нём же написал диплом.</p>
+          <p><strong>Дипломная работа.</strong> Поведенческий анализ веб-трафика для автоматизированного выявления бот-активности</p>
+        <p>Изучал принципы работы ЛВС, NAT и DHCP. В учебных проектах работал с симулятором Cisco Packet Tracer, виртуализацией, CI/CD, Kubernetes и Helm.</p><p>На преддипломной практике исследовал, как выявлять активность ботнетов по сетевым потокам без анализа содержимого пакетов.</p></article>
+        <article class="cv-entry" id="skills"><h3>Ключевые навыки</h3><p>TCP/IP · UDP · DNS · NAT · DHCP · <mark data-skill="VPN">VPN</mark> · <mark data-skill="SSH">SSH</mark> · TLS · <mark data-skill="Linux">Linux</mark> · Windows · <mark data-skill="tcpdump">tcpdump</mark> · <mark data-skill="Nginx">Nginx</mark> · <mark data-skill="systemd">systemd</mark> · <mark data-skill="Python">Python</mark> · Bash · <mark data-skill="Docker">Docker</mark> · Git</p></article></section>
+      <div class="cv-foot">
+        <a class="link" href="./index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>Портфолио</a>
+        <a class="link back" href="#top">Наверх<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
