@@ -88,7 +88,7 @@
       <div class="case-text">
         <div class="date">Feb 2025 – Apr 2025</div>
         <h3 id="h-speech">Sales call analysis</h3>
-        <p>While working at SaleBot, I built a separate call analysis service for a real estate company. The sales lead received a summary of each conversation and an assessment of the rep’s performance in the CRM.</p><p>The client and I defined the review criteria. I used ElevenLabs to transcribe each call and separate speakers, then the OpenAI API to identify their roles and evaluate the conversation.</p><p>The service processed <strong>over five hours of recordings a day</strong>. I saved the output of each step so the service could retry failed OpenAI requests using the existing transcript.</p>
+        <p>While working at SaleBot, I built a call analysis service for a separate client in real estate. It processed <strong>over five hours of recordings a day</strong>. The head of sales received a summary and a review of the rep’s performance in the CRM after each call.</p><p>The client and I agreed on review criteria. I used ElevenLabs to transcribe each call and separate speakers, then the OpenAI API to identify their roles and evaluate the conversation.</p><p>I built a REST API with FastAPI and distributed jobs across workers through RabbitMQ. I limited concurrency and set up delayed retries.</p><p>I stored the status of each step in PostgreSQL and cached intermediate results in Redis. If an OpenAI request failed, the service reused the transcript instead of calling ElevenLabs again.</p>
       </div>
       <div class="poster" aria-hidden="true"><img src="./assets/speech-en.webp" width="1700" height="1318" alt="" loading="lazy"></div>
     </article>
